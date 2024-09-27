@@ -7,8 +7,8 @@ Danach commit und push zu Github
 * Versionsnummer bump in package.json
 * git add <files> # Änderungen adden
 * git commit -m "tolle Commit message" # Commit erstellen
-* git tag 2024.04.8 # Commit taggen
-* git push --atomic origin main 2024.04.8 # alles zu Github pushen
+* git tag 2024.04.08 # Commit taggen
+* git push --atomic origin main 2024.04.08 # alles zu Github pushen
 
 ## Github Actions
 
