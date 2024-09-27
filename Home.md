@@ -1,1 +1,1 @@
-Welcome to the Feuerwehr-Beitrag-Generator wiki!
+Willkommen zum Feuerwehr-Beitrag-Generator Wiki!
