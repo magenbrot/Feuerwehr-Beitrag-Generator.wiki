@@ -7,9 +7,9 @@ TODO bei release:
 * EXPORT TAG=2024.10.02
 * git add # aenderungen adden
 * git commit -m "tolle commit message" # Commit erstellen
-* git tag ${TAG} # Commit taggen
-* git push --atomic origin main ${TAG} # alles zu GitHub pushen
-* gh release create "${TAG}" --repo="/magenbrot/Feuerwehr-Beitrag-Generator" --title="Feuerwehr-Beitrag-Generator ${TAG}" --generate-notes
+* git tag $TAG # Commit taggen
+* git push --atomic origin main $TAG # alles zu GitHub pushen
+* gh release create "$TAG" --repo="/magenbrot/Feuerwehr-Beitrag-Generator" --title="Feuerwehr-Beitrag-Generator $TAG" --generate-notes
  
 
 # Release lokal testen
