@@ -4,13 +4,12 @@ GitHub actions baut das Image und pusht es zu Docker und Github-Repo
  
 TODO bei release:
 * Versionsnummer bump in package.json
-* EXPORT TAG=2024.10.02
-* git add # aenderungen adden
-* git commit -m "tolle commit message" # Commit erstellen
-* git tag $TAG # Commit taggen
-* git push --atomic origin main $TAG # alles zu GitHub pushen
-* gh release create "$TAG" --repo="/magenbrot/Feuerwehr-Beitrag-Generator" --title="Feuerwehr-Beitrag-Generator $TAG" --generate-notes
- 
+* `export TAG=2024.10.02`
+* `git add` Änderungen adden
+* `git commit -m "tolle commit message"` Commit erstellen
+* `git tag $TAG` Commit taggen
+* `git push --atomic origin main $TAG` alles zu GitHub pushen
+* `gh release create "$TAG" --repo="/magenbrot/Feuerwehr-Beitrag-Generator" --title="Feuerwehr-Beitrag-Generator $TAG" --generate-notes` neues Release erzeugen (löst Github Action Build+Push aus)
 
 # Release lokal testen
 
