@@ -1,22 +1,16 @@
-# Neues Release
-
-Bei Release Versionsnummer in package.json anpassen.
-Danach commit und push zu Github
-
-**TODO** bei release:
+# Neues Release erstellen:
+ 
+GitHub actions baut das Image und pusht es zu Docker und Github-Repo
+ 
+TODO bei release:
 * Versionsnummer bump in package.json
-* git add <files> # Änderungen adden
-* git commit -m "tolle Commit message" # Commit erstellen
-* git tag 2024.04.08 # Commit taggen
-* git push --atomic origin main 2024.04.08 # alles zu Github pushen
-
-## Github Actions
-
-**Github Actions momentan deaktiviert!**
-
-Github Actions machen nun:
-1. ein neues Release, da der Commit einen Tag hatte
-2. bauen das Docker Image und pushen an Docker.Hub und Github.Repos
+* EXPORT TAG=2024.10.02
+* git add # aenderungen adden
+* git commit -m "tolle commit message" # Commit erstellen
+* git tag ${TAG} # Commit taggen
+* git push --atomic origin main ${TAG} # alles zu GitHub pushen
+* gh release create "${TAG}" --repo="/magenbrot/Feuerwehr-Beitrag-Generator" --title="Feuerwehr-Beitrag-Generator ${TAG}" --generate-notes
+ 
 
 # Release lokal testen
 
