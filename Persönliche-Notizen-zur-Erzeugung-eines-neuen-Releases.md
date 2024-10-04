@@ -9,7 +9,7 @@ TODO bei release:
 * `git commit -m "tolle commit message"` Commit erstellen
 * `git tag $TAG` Commit taggen
 * `git push --atomic origin main $TAG` alles zu GitHub pushen
-* `gh release create "$TAG" --repo="/magenbrot/Feuerwehr-Beitrag-Generator" --title="Feuerwehr-Beitrag-Generator $TAG" --generate-notes` neues Release erzeugen (löst Github Action Build+Push aus)
+* `gh release create "$TAG" --repo="magenbrot/Feuerwehr-Beitrag-Generator" --title="Feuerwehr-Beitrag-Generator $TAG" --generate-notes` neues Release erzeugen (löst Github Action Build+Push aus)
 
 # Release lokal testen
 
